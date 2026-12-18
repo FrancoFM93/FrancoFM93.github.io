@@ -37,7 +37,38 @@
 
       <article class="project retail-project"><div class="project-copy"><div class="project-heading"><b>02</b><div><h3>Retail Sales Intelligence</h3><span class="kind" data-i18n="retail.type">ANALYTICS ENGINEERING</span></div></div><p data-i18n="retail.desc">Workflow that turns transactional data into revenue, customer segmentation and business insights.</p><ul class="decisions"><li data-i18n="retail.d1">Dimensional modeling</li><li data-i18n="retail.d2">SQL and Pandas for analysis</li><li data-i18n="retail.d3">Streamlit for exploration</li></ul><div class="tags"><span>Python</span><span>SQL</span><span>PostgreSQL</span><span>Pandas</span><span>Streamlit</span></div></div><figure class="star-model" aria-label="Retail dimensional model" data-i18n-aria="retail.diagram"><div class="customer">customer</div><div class="product">product</div><div class="fact">FACT<br><strong>sales</strong></div><div class="date">date</div><div class="store">store</div></figure><aside class="project-links"><a href="https://github.com/FrancoFM93/retail-sales-intelligence" target="_blank" rel="noopener noreferrer" data-i18n="projects.repo">Repository ↗</a></aside></article>
 
-      <article class="project hazards-project"><div class="project-copy"><div class="project-heading"><b>03</b><div><h3 data-i18n="hazards.title">Chile Natural Hazards Intelligence Platform</h3><span class="kind" data-i18n="hazards.type">CLOUD DATA ENGINEERING</span> <span class="in-progress" data-i18n="status.progress">IN PROGRESS</span></div></div><p data-i18n="hazards.desc">Microsoft Fabric focused platform for processing and analyzing natural hazard data in Chile.</p><ul class="decisions"><li data-i18n="hazards.d1">Lakehouse and Spark exploration</li><li data-i18n="hazards.d2">Streaming ingestion is planned</li><li data-i18n="hazards.d3">Power BI is planned</li></ul><div class="tags"><span>Microsoft Fabric</span><span>Spark</span><span>Azure</span><span>Event Hubs</span><span>Power BI</span></div></div><figure class="stream-model" aria-label="Planned hazards architecture" data-i18n-aria="hazards.diagram"><div>DATA<br>SOURCES<small>APIs</small></div><i>→</i><div>EVENT<br>HUBS</div><i>→</i><div>FABRIC<br><small>LAKEHOUSE</small></div><i>→</i><div>POWER<br>BI</div><div class="spark">SPARK<small>transformations</small></div></figure><aside class="project-links muted"><span data-i18n="hazards.soon">Repository coming soon</span><span data-i18n="hazards.docs">Docs in progress</span></aside></article>
+      <article class="project hazards-project">
+        <div class="project-copy">
+          <div class="project-heading">
+            <b>03</b>
+            <div>
+              <h3 data-i18n="hazards.title">Chile Natural Hazards Platform</h3>
+              <span class="kind" data-i18n="hazards.type">DATA ENGINEERING</span>
+              <span class="in-progress" data-i18n="status.progress">IN PROGRESS</span>
+            </div>
+          </div>
+          <p data-i18n="hazards.desc">I built a Python tool to compare earthquake records from USGS and EMSC. Ingestion into Microsoft Fabric is planned.</p>
+          <ul class="decisions">
+            <li data-i18n="hazards.d1">Preserves raw responses for replay</li>
+            <li data-i18n="hazards.d2">Checks timestamps, coordinates and magnitudes</li>
+            <li data-i18n="hazards.d3">Runs offline with synthetic data</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>GeoJSON</span><span>REST APIs</span><span>pytest</span></div>
+        </div>
+        <figure class="pipeline" aria-label="USGS and EMSC responses are saved as raw JSON, normalized in Python and summarized in quality reports." data-i18n-aria="hazards.diagram">
+          <div>USGS + EMSC<small>API</small></div>
+          <i aria-hidden="true">↓</i>
+          <div data-i18n="hazards.raw">RAW JSON</div>
+          <i aria-hidden="true">↓</i>
+          <div>PYTHON<small>source_profiler</small></div>
+          <i aria-hidden="true">↓</i>
+          <div><span data-i18n="hazards.report">QUALITY REPORT</span><small>JSON + Markdown</small></div>
+        </figure>
+        <aside class="project-links">
+          <a href="https://github.com/FrancoFM93/chile-natural-hazards-platform" target="_blank" rel="noopener noreferrer" data-i18n="hazards.code" data-i18n-aria="hazards.codeLabel" aria-label="Earthquake project code on GitHub">Code ↗</a>
+          <a href="https://github.com/FrancoFM93/chile-natural-hazards-platform/blob/main/docs/source-profiling.md" target="_blank" rel="noopener noreferrer" data-i18n="hazards.docs" data-i18n-aria="hazards.docsLabel" aria-label="Earthquake source profiler docs">Docs ↗</a>
+        </aside>
+      </article>
       <article class="project cad-project"><div class="project-copy"><div class="project-heading"><b>04</b><div><h3>CAD Sidebar Preview</h3><span class="kind" data-i18n="cad.type">OPEN SOURCE · SOFTWARE ENGINEERING</span></div></div><p data-i18n="cad.desc">Nextcloud extension for inspecting CAD and laser-cutting files in a lightweight sidebar, built for a real manufacturing workflow.</p><ul class="decisions"><li data-i18n="cad.d1">DXF, DWG, LXDS and IPT support</li><li data-i18n="cad.d2">Local parsing and read-only previews</li><li data-i18n="cad.d3">Docker deployment and automated tests</li></ul><div class="tags"><span>JavaScript</span><span>PHP</span><span>Nextcloud</span><span>Canvas</span><span>Docker</span></div></div><figure class="pipeline" aria-label="CAD sidebar preview architecture" data-i18n-aria="cad.diagram"><div>WEBDAV<small>Nextcloud Files</small></div><i>↓</i><div data-i18n="cad.parser">FORMAT PARSER</div><i>↓</i><div data-i18n="cad.preview">READ-ONLY PREVIEW</div></figure><aside class="project-links"><a href="https://github.com/FrancoFM93/nextcloud-cad-sidebar" target="_blank" rel="noopener noreferrer" data-i18n="projects.repo">Repository ↗</a></aside></article>
       <p class="more" data-i18n="projects.more">More projects and experiments coming...</p>
     </section>
